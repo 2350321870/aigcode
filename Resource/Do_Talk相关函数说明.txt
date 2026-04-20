@@ -1,0 +1,20 @@
+1.TeamQuery()            //获取队友的主整型信息
+2.TeamQueryTemp()        //获取队友的付整型信息
+3.TeamQueryStr()         //获取队友的主字符串信息
+4.TeamQueryTempStr()     //获取队友的付字符串信息
+5.RangeQuery("参数")     //获取个人的排行榜信息
+                       参数可取值
+		       "experice"		"十大高手",
+		       "total_money",		"十大富豪",
+		       "PKCount",		"十大杀手",
+		       "NKCount",		"十大屠夫",
+		       "WinCount",		"常胜将军",
+		       "master",		"十大宗师",
+		       "till",		        "十大劳模",
+		       "rescue_number",	         "十大善人"
+		       "dead_count",	         "不死小强",
+		       "PKState",		"十大恶人",
+		       
+6.IsFriend()             //对方是否你的好友 0.否 1.是
+7.IsLassie()             //对方是否你的爱人 0.否 1.是
+8.IsMaster()             //对方是否与你有师徒关系 0.否 1.师 2.徒

@@ -1,0 +1,21 @@
+一 加载Boss的函数,在地图脚本中使用
+
+   addboss("lu_heifengdongsc",1,183,96,"testboss",4,"r:14 d:14 l:14 u:14",2,1); --地图名,第几个Boss,X,Y坐标,NPC名字,刷新频率(暂时屏蔽无效果）,移动步骤(要在20步之内),路点数据,重新生成时间,Boss复原时间
+
+二 BossAI函数说明
+1> 参数说明
+
+   bhp:当前血的百分比
+   bmp:当前蓝的百分比
+   EnemyID:Boss攻击的对象
+2> BossAI里可以使用的函数
+
+  1.UseDrugs(1) --0为随机取药品，>0且<总数（[NPCINFO]medical_count）为指定序号
+  2.Attack(EnemyID,1,0) --第一个参数攻击对象ID,第二个参数技能序号，为0则为物理攻击，第三个参数0:表示按序号 1:表示在物理攻击及指定技能间随机
+  3.DoTalk(EnemyID,"liaotian")--第一个参数为玩家ID（固定），第二个为任务参数
+  4.LuaQueryVar("BossVar/ref1")--取出Boss全局变量
+  5.LuaSetVar("BossVar/ref1",1)--设置Boss全局变量
+  6.AddBuff(5) --给Boss加辅助技能,参数是skill_list中的序号(1..skill_count)
+
+3>Do_Talk里可以使用的函数
+  1.AddBoss("lu_heifengdong",5,183,96,"testboss",4,"r:14 d:14 l:14 u:14",1,1) ----地图名,第几个Boss,X,Y坐标,NPC名字,刷新频率(暂时屏蔽无效果）,移动步骤(要在20步之内),路点数据,重新生成时间,Boss复原时间

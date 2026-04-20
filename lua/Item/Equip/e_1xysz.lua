@@ -1,0 +1,16 @@
+ITEMINFO = {
+list_icon = 30,
+type = "earring",
+wield_position = 8,
+is_bag_item = 1,
+name = "ÐùÔ¯Éñ×¹1×ª",
+["required/level"] = 1,
+BindType = "Used_Bind",
+dresstype = "801",
+dresscolor = 1,
+max_hp = 6500,
+str=624,
+dex = 91,
+int=91,
+value = 5250,
+}

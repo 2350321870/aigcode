@@ -1,0 +1,525 @@
+Tcf4:					
+{					
+noticeHour = 7;				
+noticeMin = 57;
+intervalTime = 120;			
+noticeContent = 35级以上玩家@18：00@0点可在洛阳城药品商人和武器商人处可分别参与@3抢粮、抢矿【活动】@0，敬请关注！;	
+startHour = 8;				
+startMin = 0;			
+startContent = 洛阳城药品商人和武器商人处的@3抢粮、抢矿【活动】@0已经开始啦，大家快来参与吧！;		
+isStart = 0;				
+endHour = 8;				
+endMin = 50;
+endContent = 洛阳城药品商人和武器商人处的@3抢粮、抢矿【活动】@0即将结束啦！未完成的玩家抓紧喽！;		
+isEnd = 0;				
+}
+T216:					
+{					
+noticeHour = 8;				
+noticeMin = 57;
+intervalTime = 120;			
+noticeContent = 35级以上玩家@19：00@0点可在洛阳城活动使者处可参与@3过关斩将【活动】和赏金猎人【活动】@0;	
+startHour = 9;				
+startMin = 0;			
+startContent = 洛阳城活动使者处的@3过关斩将【活动】@0和@3赏金猎人【活动】@0已经开始啦，大家快来参与吧！;		
+isStart = 0;				
+endHour = 9;				
+endMin = 50;
+endContent = 洛阳城活动使者处的@3过关斩将【活动】@0和@3赏金猎人【活动】@0即将结束啦！未完成的玩家抓紧喽！;		
+isEnd = 0;				
+}
+T_newycb:					
+{					
+noticeHour = 9;			
+noticeMin = 57;
+intervalTime = 120;			
+noticeContent = 35级以上玩家@110：00@0可在洛阳城活动使者处将进行@3寻宝大行动【活动】@0，大量宝物等你来寻;
+startHour = 10;				
+startMin = 0;			
+startContent = 洛阳城活动使者处的@3寻宝大行动【活动】@0已经开始了，快到洛阳城活动使者处凑凑热闹吧;		
+isStart = 0;				
+endHour = 11;				
+endMin = 50;
+endContent = 洛阳城活动使者处的@3寻宝大行动【活动】@0即将结束啦！未完成的玩家抓紧喽！;		
+isEnd = 0;				
+}
+Twinner:					
+{					
+noticeHour = 11;			
+noticeMin = 59;
+intervalTime = 120;			
+noticeContent = 35级以上玩家@112：00@0可在洛阳城活动使者处将进行@3大赢家【活动】@0，海量经验金钱等你来拿;
+startHour = 12;				
+startMin = 0;			
+startContent = 洛阳城活动使者处的@3大赢家【活动】@0已经开始了;		
+isStart = 0;				
+endHour = 13;				
+endMin = 50;
+endContent = 洛阳城活动使者处的@3大赢家【活动】@0即将结束啦！未完成的玩家抓紧喽！;		
+isEnd = 0;				
+}
+Tpotato:					
+{					
+noticeHour = 11;			
+noticeMin = 55;
+intervalTime = 120;			
+noticeContent = @3疯狂土豆战争【活动】@0将于@112：00@0在洛阳城活动专员处拉开帷幕，大家快去抢土豆啊，35级以上玩家可参与哦;
+startHour = 12;				
+startMin = 0;			
+startContent = @3土豆战争【活动】@0已经开始了，大家快去抢土豆啊;		
+isStart = 0;				
+endHour = 13;				
+endMin = 50;
+endContent = @3土豆战争【活动】@0即将结束啦！未完成的玩家抓紧喽！;		
+isEnd = 0;				
+}
+Tmigong:					
+{					
+noticeHour = 12;			
+noticeMin = 57;
+intervalTime = 120;			
+noticeContent = 梦幻般的@3迷宫幻境【活动】@0将在@113：00@0点开始，详情请见建康城副本使者;
+startHour = 13;				
+startMin = 0;			
+startContent = @3迷宫幻境【活动】@0已经开始了;		
+isStart = 0;				
+endHour = 13;				
+endMin = 55;
+endContent = @1迷宫幻境【活动】@0即将结束了！未完成的玩家抓紧喽！;		
+isEnd = 0;				
+}
+Tfkdcg:					
+{					
+noticeHour = 15;			
+noticeMin = 57;
+intervalTime = 120;			
+noticeContent = 35级以上玩家@116：00@0可在洛阳城活动使者处将进行@3疯狂大采购【活动】@0敬请关注！;
+startHour = 16;				
+startMin = 0;			
+startContent = @3疯狂大采购【活动】@0已经开始了;		
+isStart = 0;				
+endHour = 17;				
+endMin = 50;
+endContent = @1疯狂大采购【活动】@0即将结束啦！未完成的玩家抓紧喽！;		
+isEnd = 0;				
+}
+Tbzyh:					
+{					
+noticeHour = 19;			
+noticeMin = 57;
+intervalTime = 120;			
+noticeContent = 35级以上玩家@120：00@0可在洛阳城活动使者处将进行@3捕捉冤魂【活动】@0敬请关注！;
+startHour = 20;				
+startMin = 0;			
+startContent = @3捕捉冤魂【活动】@0已经开始了;		
+isStart = 0;				
+endHour = 20;				
+endMin = 50;
+endContent = @3捕捉冤魂【活动】@0即将结束啦！未完成的玩家抓紧喽！;		
+isEnd = 0;				
+}
+Twinner1:					
+{					
+noticeHour = 17;			
+noticeMin = 58;
+intervalTime = 90;			
+noticeContent = 35级以上玩家@118：00@0可在洛阳城活动使者处将进行@3大赢家【活动】@0，海量经验金钱等你来拿;
+startHour = 18;				
+startMin = 0;			
+startContent = @3大赢家【活动】@0已经开始了;		
+isStart = 0;				
+endHour = 21;				
+endMin = 50;
+endContent = @3大赢家【活动】@0即将结束啦！未完成的玩家抓紧喽！;		
+isEnd = 0;				
+}
+Tbossta:					
+{					
+noticeHour = 18;			
+noticeMin = 58;
+intervalTime = 120;			
+noticeContent = 35级以上玩家@119：00@0可在活动专员的【BOSS塔活动】@0将于@119：00@0开始;
+startHour = 19;				
+startMin = 0;			
+startContent = @3【BOSS塔活动】@0已经开始了;		
+isStart = 0;				
+endHour = 20;				
+endMin = 50;
+endContent = @3【BOSS塔活动】@0即将结束啦！未完成的玩家抓紧喽！;		
+isEnd = 0;				
+}
+Tcf41:					
+{					
+noticeHour = 22;				
+noticeMin = 57;
+intervalTime = 120;			
+noticeContent = 35级以上玩家@123：00@0点可在洛阳城药品商人和武器商人处可分别参与@3抢粮、抢矿【活动】@0，敬请关注！;	
+startHour = 23;				
+startMin = 0;			
+startContent = @3抢粮、抢矿【活动】@0已经开始啦，大家快来参与吧！;		
+isStart = 0;				
+endHour = 23;				
+endMin = 50;
+endContent = @3抢粮、抢矿【活动】@0即将结束啦！未完成的玩家抓紧喽！;		
+isEnd = 0;				
+}
+Tbangzhan:					
+{					
+noticeHour = 21;				
+noticeMin = 57;
+intervalTime = 60;			
+noticeContent = 热血澎湃的@3帮派战争@0即将打响，让我族男儿捍卫自己神圣的帮派吧，活动详情见宫殿@2晋帝@0或者@2战争使者@0;	
+startHour = 22;				
+startMin = 0;			
+startContent = @3帮战@0已经开启，热血男儿拿起你们的武器进攻吧！;		
+isStart = 0;				
+endHour = 22;				
+endMin = 50;
+endContent = @3帮战@0还有10分钟结束，我朝将士抓紧时间奋勇杀敌！;		
+isEnd = 0;				
+}
+Tnotic1:					
+{					
+noticeHour = 1;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;	
+startHour = 1;				
+startMin = 30;			
+startContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;		
+isStart = 0;				
+endHour = 1;				
+endMin = 50;
+endContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;		
+isEnd = 0;				
+}
+Tnotic2:					
+{					
+noticeHour = 2;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 战役四起，国战帮战奖励优化。你想获得更多的奖励吗！你想拥有一个霸气给力的头衔吗？那就想参加我们的国战和帮战吧！;	
+startHour = 2;				
+startMin = 30;			
+startContent = 帮战新奖励！每杀1人可获得10万经验，帮战按照积分模式积分越高奖励越高！(奖励有大量经验、黄金宝箱、铜币、宠物食品【精】！）;		
+isStart = 0;				
+endHour = 2;				
+endMin = 50;
+endContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;		
+isEnd = 0;				
+}
+Tnotic3:					
+{					
+noticeHour = 3;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;	
+startHour = 3;				
+startMin = 30;			
+startContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;		
+isStart = 0;				
+endHour = 3;				
+endMin = 50;
+endContent = 国战新奖励！每杀1人可获得10万经验，国战按照积分模式积分越高奖励越高！（奖励有大量经验、强化石、铜币、宠物大金丹、称号！）;		
+isEnd = 0;				
+}
+Tnotic4:					
+{					
+noticeHour = 4;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 每周六国战结束后，积分最低的国家有一定概率被其他国家吞并而灭亡！请各路英雄豪杰为自己的国家而奋战，杀出一条血路来吧！！！;	
+startHour = 4;				
+startMin = 30;			
+startContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;		
+isStart = 0;				
+endHour = 4;				
+endMin = 50;
+endContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;		
+isEnd = 0;				
+}
+Tnotic5:					
+{					
+noticeHour = 5;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;	
+startHour = 5;				
+startMin = 30;			
+startContent = 战役四起，国战帮战奖励优化。你想获得更多的奖励吗！你想拥有一个霸气给力的头衔吗？那就想参加我们的国战和帮战吧！;		
+isStart = 0;				
+endHour = 5;				
+endMin = 50;
+endContent = 帮战新奖励！每杀1人可获得10万经验，帮战按照积分模式积分越高奖励越高！(奖励有大量经验、黄金宝箱、铜币、宠物食品【精】！）;		
+isEnd = 0;				
+}
+Tnotic6:					
+{					
+noticeHour = 6;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;	
+startHour = 6;				
+startMin = 30;			
+startContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;		
+isStart = 0;				
+endHour = 6;				
+endMin = 50;
+endContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;		
+isEnd = 0;				
+}
+Tnotic7:					
+{					
+noticeHour = 7;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 国战新奖励！每杀1人可获得10万经验，国战按照积分模式积分越高奖励越高！（奖励有大量经验、强化石、铜币、宠物大金丹、称号！）;	
+startHour = 7;				
+startMin = 30;			
+startContent = 每周六国战结束后，积分最低的国家有一定概率被其他国家吞并而灭亡！请各路英雄豪杰为自己的国家而奋战，杀出一条血路来吧！！！;		
+isStart = 0;				
+endHour = 7;				
+endMin = 50;
+endContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;		
+isEnd = 0;				
+}
+Tnotic8:					
+{					
+noticeHour = 8;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;	
+startHour = 8;				
+startMin = 30;			
+startContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;		
+isStart = 0;				
+endHour = 8;				
+endMin = 50;
+endContent = 战役四起，国战帮战奖励优化。你想获得更多的奖励吗！你想拥有一个霸气给力的头衔吗？那就想参加我们的国战和帮战吧！;		
+isEnd = 0;				
+}
+Tnotic9:					
+{					
+noticeHour = 9;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 帮战新奖励！每杀1人可获得10万经验，帮战按照积分模式积分越高奖励越高！(奖励有大量经验、黄金宝箱、铜币、宠物食品【精】！）;	
+startHour = 9;				
+startMin = 30;			
+startContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;		
+isStart = 0;				
+endHour = 9;				
+endMin = 50;
+endContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;		
+isEnd = 0;				
+}
+Tnotic10:					
+{					
+noticeHour = 10;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;	
+startHour = 10;				
+startMin = 30;			
+startContent = 国战新奖励！每杀1人可获得10万经验，国战按照积分模式积分越高奖励越高！（奖励有大量经验、强化石、铜币、宠物大金丹、称号！）;		
+isStart = 0;				
+endHour = 10;				
+endMin = 50;
+endContent = 每周六国战结束后，积分最低的国家有一定概率被其他国家吞并而灭亡！请各路英雄豪杰为自己的国家而奋战，杀出一条血路来吧！！！;		
+isEnd = 0;				
+}
+Tnotic11:					
+{					
+noticeHour = 11;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;	
+startHour = 11;				
+startMin = 30;			
+startContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;		
+isStart = 0;				
+endHour = 11;				
+endMin = 50;
+endContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;		
+isEnd = 0;				
+}
+Tnotic12:					
+{					
+noticeHour = 12;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 战役四起，国战帮战奖励优化。你想获得更多的奖励吗！你想拥有一个霸气给力的头衔吗？那就想参加我们的国战和帮战吧！;	
+startHour = 12;				
+startMin = 30;			
+startContent = 帮战新奖励！每杀1人可获得10万经验，帮战按照积分模式积分越高奖励越高！(奖励有大量经验、黄金宝箱、铜币、宠物食品【精】！）;		
+isStart = 0;				
+endHour = 12;				
+endMin = 50;
+endContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;		
+isEnd = 0;				
+}
+Tnotic13:					
+{					
+noticeHour = 13;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;	
+startHour = 13;				
+startMin = 30;			
+startContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;		
+isStart = 0;				
+endHour = 13;				
+endMin = 50;
+endContent = 国战新奖励！每杀1人可获得10万经验，国战按照积分模式积分越高奖励越高！（奖励有大量经验、强化石、铜币、宠物大金丹、称号！）;		
+isEnd = 0;				
+}
+Tnotic14:					
+{					
+noticeHour = 14;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 每周六国战结束后，积分最低的国家有一定概率被其他国家吞并而灭亡！请各路英雄豪杰为自己的国家而奋战，杀出一条血路来吧！！！;	
+startHour = 14;				
+startMin = 30;			
+startContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;		
+isStart = 0;				
+endHour = 14;				
+endMin = 50;
+endContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;		
+isEnd = 0;				
+}
+Tnotic15:					
+{					
+noticeHour = 15;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;	
+startHour = 15;				
+startMin = 30;			
+startContent = 战役四起，国战帮战奖励优化。你想获得更多的奖励吗！你想拥有一个霸气给力的头衔吗？那就想参加我们的国战和帮战吧！;		
+isStart = 0;				
+endHour = 15;				
+endMin = 50;
+endContent = 帮战新奖励！每杀1人可获得10万经验，帮战按照积分模式积分越高奖励越高！(奖励有大量经验、黄金宝箱、铜币、宠物食品【精】！）;		
+isEnd = 0;				
+}
+Tnotic16:					
+{					
+noticeHour = 16;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;	
+startHour = 16;				
+startMin = 30;			
+startContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;		
+isStart = 0;				
+endHour = 16;				
+endMin = 50;
+endContent = 7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;		
+isEnd = 0;				
+}
+Tnotic17:					
+{					
+noticeHour = 17;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 国战新奖励！每杀1人可获得10万经验，国战按照积分模式积分越高奖励越高！（奖励有大量经验、强化石、铜币、宠物大金丹、称号！）;	
+startHour = 17;				
+startMin = 30;			
+startContent = 每周六国战结束后，积分最低的国家有一定概率被其他国家吞并而灭亡！请各路英雄豪杰为自己的国家而奋战，杀出一条血路来吧！！！;		
+isStart = 0;				
+endHour = 17;				
+endMin = 50;
+endContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;		
+isEnd = 0;				
+}
+Tnotic18:					
+{					
+noticeHour = 18;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;	
+startHour = 18;				
+startMin = 30;			
+startContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;		
+isStart = 0;				
+endHour = 18;				
+endMin = 50;
+endContent = 战役四起，国战帮战奖励优化。你想获得更多的奖励吗！你想拥有一个霸气给力的头衔吗？那就想参加我们的国战和帮战吧！;		
+isEnd = 0;				
+}
+Tnotic19:					
+{					
+noticeHour = 19;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 帮战新奖励！每杀1人可获得10万经验，帮战按照积分模式积分越高奖励越高！(奖励有大量经验、黄金宝箱、铜币、宠物食品【精】！）;	
+startHour = 19;				
+startMin = 30;			
+startContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;		
+isStart = 0;				
+endHour = 19;				
+endMin = 50;
+endContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;		
+isEnd = 0;				
+}
+Tnotic20:					
+{					
+noticeHour = 20;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;	
+startHour = 20;				
+startMin = 30;			
+startContent = 国战新奖励！每杀1人可获得10万经验，国战按照积分模式积分越高奖励越高！（奖励有大量经验、强化石、铜币、宠物大金丹、称号！）;		
+isStart = 0;				
+endHour = 20;				
+endMin = 50;
+endContent = 每周六国战结束后，积分最低的国家有一定概率被其他国家吞并而灭亡！请各路英雄豪杰为自己的国家而奋战，杀出一条血路来吧！！！;		
+isEnd = 0;				
+}
+Tnotic21:					
+{					
+noticeHour = 21;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;	
+startHour = 21;				
+startMin = 30;			
+startContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;		
+isStart = 0;				
+endHour = 21;				
+endMin = 50;
+endContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;		
+isEnd = 0;				
+}
+Tnotic22:					
+{					
+noticeHour = 22;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 战役四起，国战帮战奖励优化。你想获得更多的奖励吗！你想拥有一个霸气给力的头衔吗？那就想参加我们的国战和帮战吧！;	
+startHour = 22;				
+startMin = 30;			
+startContent = 帮战新奖励！每杀1人可获得10万经验，帮战按照积分模式积分越高奖励越高！(奖励有大量经验、黄金宝箱、铜币、宠物食品【精】！）;		
+isStart = 0;				
+endHour = 22;				
+endMin = 50;
+endContent = 统一OL增加最新千里押镖以及新的各种超级道具。详情请关注游戏公告。;		
+isEnd = 0;				
+}
+Tnotic23:					
+{					
+noticeHour = 23;				
+noticeMin = 10;
+intervalTime = 3600;			
+noticeContent = 每日签到可以随机获得各种状态。连续签到还可以得到最炫称号，成为名人哦！详情请关注建康城NPC活动使者。;	
+startHour = 23;				
+startMin = 30;			
+startContent = 商城连续7天6折出售，来吧！机会不多。还在等什么啊？详情请直接进入道具商城查看。;		
+isStart = 0;				
+endHour = 23;				
+endMin = 50;
+endContent = 国战新奖励！每杀1人可获得10万经验，国战按照积分模式积分越高奖励越高！（奖励有大量经验、强化石、铜币、宠物大金丹、称号！）;		
+isEnd = 0;				
+}

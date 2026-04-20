@@ -1,0 +1,6 @@
+1.SmallHint.txt 客户端通告信息配置文件
+2.SysHint.txt 客户端个人提示信息配置文件
+
+特别声明：这两个文件，不充许删行，SmallHint.txt要保持在296行，
+          SysHint.txt要保持在394行，如需添加，则需跟服务端程序
+          商讨解决,推荐使用EditPlus进行编辑修改。

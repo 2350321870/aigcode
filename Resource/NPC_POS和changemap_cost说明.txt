@@ -1,0 +1,14 @@
+NPC_POS.txt说明：
+例：游方和尚,youfanghs,lu_changqmk,330,129
+NPC名字：游方和尚
+NPC脚本名字及ID：youfanghs
+NPC所在地图名字：lu_changqmk
+NPC坐在位置X,Y坐标：330，129
+
+
+changemap_cost.txt说明：
+例：lu_jishi1:lu_jishi2,100;lu_luoshuicun,200
+原始地图名字：lU_jishi1
+到目标地图名字和费用：lu_jishi2,需要100铜币
+同理到lu_luoshuicun需要200铜币
+中间用";"作为间隔

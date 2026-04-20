@@ -1,0 +1,16 @@
+ITEMINFO = {
+	icon = 916,
+	list_icon = 27,
+	type = "pants",
+	wield_position = 5,
+	is_bag_item = 1,
+	name = "ÐùÔ¯ÉñëÖ1×ª",
+	["required/level"] = 1,
+	BindType = "ImmediatelyBind",
+	dresstype = "801",
+	dresscolor = 1,
+	max_hp = 6500,
+	defense = 6164,
+	max_damage = 845,
+	value = 10500,
+}

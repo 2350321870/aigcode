@@ -1,0 +1,16 @@
+ITEMINFO = {
+list_icon = 28,
+type = "shoes",
+wield_position = 6,
+is_bag_item = 1,
+name = "ÐùÔ¯ÉñÂÄ1×ª",
+["required/level"] = 1,
+BindType = "Used_Bind",
+dresstype = "801",
+dresscolor = 1,
+dex = 624,
+str=228,
+int=228,
+max_hp = 6500,
+value = 5250,
+}

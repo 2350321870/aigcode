@@ -1,0 +1,23 @@
+MAPINFO={
+name="ÀÞÌ¨",
+map="map084",
+mapa="map084a",
+NPCMax=1,
+markx= 123,		
+marky= 99,		
+RoomID= "lu_pk01",
+fight= 3,
+diesend="lu_jkc",
+stall= 0,
+occupy= 0,
+dieloss= 1,
+level=3,
+firstmap="lu_pk01",
+maptype = 3,
+diebackmap = "lu_jkc",
+keeptime = 60,
+mancnt =40,
+noRide = 1,
+nozb=1,
+}
+addnpc("pk",54,76);

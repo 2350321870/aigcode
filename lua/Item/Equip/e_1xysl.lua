@@ -1,0 +1,16 @@
+ITEMINFO = {
+list_icon = 29,
+type = "necklace",
+wield_position = 9,
+is_bag_item = 1,
+name = "ÐùÔ¯ÉñÁ´1×ª",
+["required/level"] = 1,
+BindType = "Used_Bind",
+dresstype = "801",
+dresscolor = 1,
+int = 624,
+dex = 91,
+str=91,
+max_hp = 6500,
+value = 5250,
+}
